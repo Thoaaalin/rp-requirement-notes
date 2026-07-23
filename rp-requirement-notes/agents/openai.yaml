@@ -1,0 +1,4 @@
+interface:
+  display_name: "RP 原型需求备注"
+  short_description: "按页面顺序分析 RP 文件与原型截图，生成可供开发和测试使用的元素级需求备注"
+  default_prompt: "使用 $rp-requirement-notes 按原型页面顺序生成开发与测试可执行的需求备注。"
